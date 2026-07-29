@@ -1,0 +1,5 @@
+# Білд NUI генерується перед деплоєм, у git не тримаємо
+/dist/
+web/node_modules/
+web/.vite/
+*.log
